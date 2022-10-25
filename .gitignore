@@ -27,7 +27,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -38,3 +37,7 @@ next-env.d.ts
 
 # firebase admin SDK private key
 privateKey.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
